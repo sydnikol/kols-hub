@@ -1,0 +1,38 @@
+name: Combine Verification
+
+# Verification-only workflow for the KOLHUB combine pass (combine-plan.md section 7).
+# Runs install, type-check, and build so the repo's build state is on record.
+# It does not deploy anything.
+
+on:
+  push:
+    branches: [combine-verification]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  verify:
+    name: Install, type-check, build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repo
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        # Mirrors the Netlify production install in netlify.toml.
+        run: npm install --legacy-peer-deps
+
+      - name: Type-check (tsc --noEmit)
+        # package.json has no "type-check" script; this is the direct equivalent.
+        run: npx tsc --noEmit
+
+      - name: Build (vite build)
+        if: ${{ !cancelled() }}
+        run: npm run build
