@@ -1001,7 +1001,7 @@ export const POTS_EPISODE_PROTOCOL = {
     'Ask yes/no questions',
     'Provide water',
     'Quiet environment',
-    'Call Quincy or Da\'Veon',
+    'Call Da\'Veon',
     'If medical emergency: 911 + notify partners'
   ]
 };
@@ -1058,20 +1058,15 @@ export const EMERGENCY_INFO = {
   bloodType: 'A Positive',
   emergencyContacts: [
     {
-      name: 'Quincy',
-      relationship: 'Partner',
-      priority: 1
-    },
-    {
       name: 'Da\'Veon',
       relationship: 'Partner',
-      priority: 2
+      priority: 1
     },
     {
       name: 'Mary Jones',
       relationship: 'Mother',
       phone: '913-638-8640',
-      priority: 3
+      priority: 2
     }
   ],
   instructions: [
