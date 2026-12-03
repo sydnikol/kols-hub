@@ -60,7 +60,7 @@
 - **Communication:** Twilio, SendGrid
 
 #### 5. SUPPORT NETWORK DOCUMENTATION
-- Handbooks for specific people (Quincy, Mom, Da'Veon, etc.)
+- Handbooks for specific people (Mom, Da'Veon, etc.)
 - Emergency protocols
 - Self-advocacy scripts
 - Partner communication guides
