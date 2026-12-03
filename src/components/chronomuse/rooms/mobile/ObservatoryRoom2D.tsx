@@ -8,8 +8,7 @@ import {
   BookOpen,
   Circle,
   Orbit,
-  Zap,
-  Eye
+  Zap
 } from 'lucide-react';
 
 export default function ObservatoryRoom2D() {

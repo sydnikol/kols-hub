@@ -1,5 +1,5 @@
 import axios from 'axios';
-import { HealthPortalData } from '../types';
+import { HealthPortalData } from '../../types/adaptive-types';
 
 export class HealthPortalIntegration {
   private userSessions: Map<string, { accessToken: string; refreshToken: string }>;

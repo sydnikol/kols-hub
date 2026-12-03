@@ -253,6 +253,12 @@ export interface DreamEntry {
   tags: string[];
   clarity: number; // 1-5
   recurring: boolean;
+  // Fields read by DreamPatterns / DreamGallery:
+  lucidity?: number; // 1-5
+  sleepQuality?: number; // 1-10
+  emotions?: string[]; // read by DreamPatterns analysis
+  description?: string;
+  time?: string;
 }
 
 // Get current moon phase (simplified calculation)

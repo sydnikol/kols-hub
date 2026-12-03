@@ -70,7 +70,7 @@ interface DayPlan {
 }
 
 interface WeekPlan {
-  [key: string]: DayPlan; // key is DayOfWeek
+  [key: string]: DayPlan | string; // key is DayOfWeek; 'weekStart' holds the ISO date string
   weekStart: string; // ISO date string
 }
 
@@ -304,7 +304,7 @@ export const GothicMealPlanner: React.FC<GothicMealPlannerProps> = ({ onGenerate
       setWeekPlan(prev => ({
         ...prev,
         [selectedSlot.day]: {
-          ...prev[selectedSlot.day],
+          ...(prev[selectedSlot.day] as DayPlan),
           [selectedSlot.meal]: { recipeId, notes: '' },
         },
       }));
@@ -317,7 +317,7 @@ export const GothicMealPlanner: React.FC<GothicMealPlannerProps> = ({ onGenerate
     setWeekPlan(prev => ({
       ...prev,
       [day]: {
-        ...prev[day],
+        ...(prev[day] as DayPlan),
         [meal]: { recipeId: null },
       },
     }));
@@ -338,7 +338,7 @@ export const GothicMealPlanner: React.FC<GothicMealPlannerProps> = ({ onGenerate
       setWeekPlan(prev => ({
         ...prev,
         [day]: {
-          ...prev[day],
+          ...(prev[day] as DayPlan),
           [meal]: { recipeId: copiedId, notes: '' },
         },
       }));

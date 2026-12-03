@@ -318,7 +318,7 @@ class InworldAIIntegration {
   async generateContent(
     characterId: string,
     topic: string,
-    type: 'youtube' | 'tiktok' | 'blog' | 'social'
+    type: 'youtube' | 'tiktok' | 'blog' | 'social' | 'creative' | 'technical'
   ): Promise<string> {
     const session = await this.startSession(characterId, { type, topic });
 

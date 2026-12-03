@@ -58,6 +58,8 @@ export interface BodyWeather {
   painLevel: number; // 1-10
   painLocations?: string[];
   mood: string;
+  anxietyLevel?: number; // 1-10, read by HealthSceneSuggestions
+  moodLevel?: number; // 1-10, read by HealthSceneSuggestions
   symptoms: string[];
   triggers?: string[];
   notes?: string;

@@ -1509,7 +1509,7 @@ const CaregiverInterface: React.FC = () => {
                         >
                           <div className="flex items-center gap-3">
                             {item.caregiverCanHandle && (
-                              <CheckCircle className="w-4 h-4 text-green-400" title="Caregiver can handle" />
+                              <span title="Caregiver can handle"><CheckCircle className="w-4 h-4 text-green-400" /></span>
                             )}
                             <div>
                               <span className="text-white font-semibold">{item.name}</span>

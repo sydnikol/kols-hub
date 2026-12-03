@@ -7,7 +7,7 @@ import {
   VitalsThreshold,
   Appointment,
   EmergencyProfile,
-} from '../models/HealthModels';
+} from '../../models/adaptive/HealthModels';
 
 export class HealthManagementService {
   private conditions: Map<string, Condition>;

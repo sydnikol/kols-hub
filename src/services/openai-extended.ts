@@ -872,7 +872,7 @@ High quality, social media optimized`;
       tts: stats.tts || { calls: 0, cost: 0 },
       embeddings: stats.embeddings || { calls: 0, cost: 0 },
       assistants: stats.assistants || { calls: 0, cost: 0 },
-      totalCost: Object.values(stats).reduce((sum: number, s: any) => sum + (s.cost || 0), 0)
+      totalCost: Number(Object.values(stats).reduce((sum: number, s: any) => sum + (s.cost || 0), 0))
     };
   }
 }

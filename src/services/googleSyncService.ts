@@ -10,6 +10,7 @@
  */
 
 import { Capacitor } from '@capacitor/core';
+import { Preferences } from '@capacitor/preferences';
 
 // Types
 export interface GoogleAuthConfig {

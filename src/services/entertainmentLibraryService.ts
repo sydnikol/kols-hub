@@ -39,7 +39,7 @@ export interface WatchList {
   title: string;
   type: 'movie' | 'series' | 'documentary' | 'anime' | 'youtube_playlist';
   genre: string[];
-  mood: 'uplifting' | 'relaxing' | 'exciting' | 'thought-provoking' | 'funny';
+  mood: 'uplifting' | 'relaxing' | 'exciting' | 'thought-provoking' | 'funny' | 'inspiring';
   platform: string[];
   description: string;
   episodeCount?: number;

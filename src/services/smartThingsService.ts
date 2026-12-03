@@ -119,6 +119,7 @@ export interface AutomationTrigger {
   time?: string; // HH:mm format
   healthMetric?: 'pain' | 'energy' | 'mood' | 'anxiety';
   healthThreshold?: number;
+  threshold?: number; // generic threshold used by health triggers in examples
   comparison?: 'above' | 'below' | 'equals';
 }
 

@@ -1,6 +1,6 @@
 import axios from 'axios';
-import { TelemedicineSession } from '../types';
-import { config } from '../config';
+import { TelemedicineSession } from '../../types/adaptive-types';
+import { config } from '../../config/adaptive-config';
 
 export class TelemedicineService {
   private activeSessions: Map<string, TelemedicineSession>;

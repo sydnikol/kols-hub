@@ -1,4 +1,4 @@
-import { SupportedLanguage } from '../types';
+import { SupportedLanguage } from '../../types/adaptive-types';
 import * as fs from 'fs';
 import * as path from 'path';
 

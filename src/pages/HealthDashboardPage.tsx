@@ -53,6 +53,7 @@ interface LabResult {
   date: string;
   testName: string;
   result: string;
+  value?: string; // numeric value as string, read by the trend analysis
   unit: string;
   normalRange: string;
   status: 'normal' | 'high' | 'low' | 'critical';
@@ -1179,11 +1180,11 @@ const HealthDashboardPage: React.FC = () => {
               <div className="bg-gradient-to-br from-blue-900/30 to-cyan-900/30 p-6 rounded-xl border border-cyan-500/30 mt-6">
                 <h3 className="text-lg font-bold text-cyan-300 mb-4">Test Result Trends</h3>
 
-                {labResults.length > 0 ? (
+                {labs.length > 0 ? (
                   <div className="space-y-6">
                     {/* Group by test name and show trends */}
-                    {Array.from(new Set(labResults.map(r => r.testName))).map((testName) => {
-                      const testData = labResults
+                    {Array.from(new Set(labs.map(r => r.testName))).map((testName) => {
+                      const testData = labs
                         .filter(r => r.testName === testName)
                         .sort((a, b) => new Date(a.date).getTime() - new Date(b.date).getTime());
 

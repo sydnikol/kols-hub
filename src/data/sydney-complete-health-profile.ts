@@ -1096,7 +1096,7 @@ export function getMedicationByName(name: string) {
   for (const category of COMPLETE_MEDICATIONS) {
     const med = category.medications.find(
       m => m.name.toLowerCase().includes(name.toLowerCase()) ||
-           (m.genericName && m.genericName.toLowerCase().includes(name.toLowerCase()))
+           ((m as { genericName?: string }).genericName?.toLowerCase().includes(name.toLowerCase()) ?? false)
     );
     if (med) return { ...med, category: category.category };
   }

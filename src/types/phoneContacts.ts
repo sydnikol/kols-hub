@@ -82,6 +82,7 @@ export interface ContactPermissionStatus {
   granted: boolean;
   canRequest: boolean;
   platform: 'ios' | 'android' | 'web';
+  error?: string; // set when the contacts plugin is unavailable
 }
 
 export interface ContactSearchOptions {

@@ -644,6 +644,7 @@ class PayloadIntegrationService {
         id: 'global_1',
         slug: slug,
         ...data,
+        createdAt: new Date().toISOString(),
         updatedAt: new Date().toISOString()
       };
 

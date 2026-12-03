@@ -175,9 +175,9 @@ const CardFront = styled(Box)<{
   position: 'relative',
   overflow: 'hidden',
   transform: isReversed ? 'rotate(180deg)' : 'rotate(0deg)',
-  animation: isFlipping
+  animation: (isFlipping
     ? css`${flipCard} 0.6s ease-in-out`
-    : css`${dealCard} 0.6s ease-out ${dealDelay}ms both`,
+    : css`${dealCard} 0.6s ease-out ${dealDelay}ms both`) as any, // MUI css`` helper result; the styled() interpolation typing rejects it inline
   cursor: 'pointer',
   transition: 'box-shadow 0.3s ease',
   '&:hover': {

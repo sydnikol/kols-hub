@@ -3,6 +3,8 @@
  * Syncs health data, notifications, and provides quick actions
  */
 
+import type { PluginListenerHandle } from '@capacitor/core';
+
 export interface WearOSPlugin {
   /**
    * Check if a Wear OS device is connected
@@ -54,7 +56,7 @@ export interface WearOSPlugin {
   addListener(
     eventName: 'healthData',
     listenerFunc: (data: HealthData) => void
-  ): Promise<void>;
+  ): Promise<PluginListenerHandle>;
 
   /**
    * Listen for watch connection status changes
@@ -62,7 +64,7 @@ export interface WearOSPlugin {
   addListener(
     eventName: 'connectionStatus',
     listenerFunc: (data: { connected: boolean; deviceName?: string }) => void
-  ): Promise<void>;
+  ): Promise<PluginListenerHandle>;
 
   /**
    * Remove all listeners

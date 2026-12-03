@@ -92,7 +92,7 @@ export class SmartThingsConnector {
     return await this.makeRequest(`https://api.smartthings.com/v1/devices/${deviceId}/status`);
   }
 
-  async controlDevice(deviceId: string, capability: string, command: string, args: any[] = []) {
+  async controlDevice(deviceId: string, capability: string, command: string, args: any[] | Record<string, any> = []) {
     return await this.makeRequest(
       `https://api.smartthings.com/v1/devices/${deviceId}/commands`,
       {

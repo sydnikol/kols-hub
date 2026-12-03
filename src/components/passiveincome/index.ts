@@ -1,2 +1,2 @@
 // Passive Income Explorer exports
-export { PassiveIncomeExplorer, default } from './PassiveIncomeExplorer';
+export { default, default as PassiveIncomeExplorer } from './PassiveIncomeExplorer';

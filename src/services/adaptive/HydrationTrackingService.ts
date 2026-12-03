@@ -3,7 +3,7 @@ import {
   SodiumIntakeLog,
   DailyNutritionSummary,
   AlertRule,
-} from '../models/HealthModels';
+} from '../../models/adaptive/HealthModels';
 
 export class HydrationTrackingService {
   private hydrationLogs: HydrationLog[];

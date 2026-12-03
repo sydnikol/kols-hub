@@ -40,8 +40,8 @@ interface ConvoyProject {
       retry_count: number;
     };
     ratelimit?: {
-      count: number;
-      duration: number;
+      count?: number;
+      duration?: number;
     };
     retention_policy?: {
       policy: string;

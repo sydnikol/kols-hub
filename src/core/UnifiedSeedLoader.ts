@@ -355,7 +355,7 @@ class UnifiedSeedLoader {
   private async loadLearningIdeas(): Promise<void> {
     try {
       const data = await import('../data/learning/learning-curriculum-300');
-      const curriculum = data.learningCurriculum || data.default || [];
+      const curriculum = data.learningCurriculum || (data as any).default || [];
 
       curriculum.forEach((item: any, index: number) => {
         this.ideas.push({
@@ -384,7 +384,7 @@ class UnifiedSeedLoader {
   private async loadMentalHealthIdeas(): Promise<void> {
     try {
       const data = await import('../data/mentalHealthIdeas.json');
-      const items = Array.isArray(data.default) ? data.default : [];
+      const items: any[] = Array.isArray(data.default) ? (data.default as unknown as any[]) : []; // NOTE: mentalHealthIdeas.json is {categories:[{items}]}-shaped, so this currently yields [] — see report
 
       items.forEach((item: any, index: number) => {
         this.ideas.push({

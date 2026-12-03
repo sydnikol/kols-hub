@@ -7,7 +7,7 @@
 import React, { useState, useEffect } from 'react';
 import { Shield, Sword, Dice6, Users, Bot, Map, Book, Backpack, Sparkles } from 'lucide-react';
 import { DnDCharacter, DnDCampaign, DnDCombatEncounter, DnDQuest } from './types';
-import { DiceRollerComponent as DiceRoller } from './DiceRoller';
+import { DiceRollerComponent as DiceRoller, DiceRoller as DiceRollerEngine } from './DiceRoller';
 import { CombatTracker } from './CombatTracker';
 import { CharacterSheet } from './CharacterSheet';
 import { AIDungeonMaster } from './AIDungeonMaster';
@@ -179,7 +179,7 @@ export const DnDGameEngine: React.FC = () => {
     encounter: DnDCombatEncounter
   ) => {
     // Implementation for combat actions
-    const diceRoller = new DiceRoller();
+    const diceRoller = new DiceRollerEngine();
 
     switch (actionType) {
       case 'attack':

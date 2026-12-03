@@ -565,7 +565,7 @@ export const getContextualRecommendations = async () => {
  * Get AI-powered task prioritization
  */
 export const getAIPrioritizedTasks = async () => {
-  const tasks = await db.tasks.where('completed').equals(false).toArray();
+  const tasks = await db.tasks.where('completed').equals(false as any).toArray();
 
   // Get current energy level
   const today = new Date();

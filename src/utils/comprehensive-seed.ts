@@ -3,7 +3,7 @@
  * Master data initialization for the complete Personal OS
  */
 
-import { db } from './database';
+import { db, type CourseProgress, type Task, type AIConversation } from './database';
 import { MY_MEDICATIONS } from '../data/medications';
 import { PASSIVE_INCOME_STREAMS, RECENT_INCOME_ACTIVITIES } from '../data/passive-income-seed';
 
@@ -160,7 +160,7 @@ async function seedPassiveIncomeData() {
 }
 
 async function seedEducationData() {
-  const courses = [
+  const courses: CourseProgress[] = [
     {
       platform: 'Coursera',
       courseName: 'Full Stack Web Development',
@@ -247,7 +247,7 @@ async function seedLifeManagementData() {
   localStorage.setItem('habits', JSON.stringify(habits));
 
   // Tasks
-  const tasks = [
+  const tasks: Task[] = [
     {
       title: 'Take morning medications',
       description: 'Full medication routine',
@@ -335,7 +335,7 @@ async function seedHomeLivingData() {
 
 async function seedResourcesData() {
   // AI Conversations
-  const conversations = [
+  const conversations: AIConversation[] = [
     {
       timestamp: new Date(),
       mode: 'companion',

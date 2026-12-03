@@ -464,7 +464,7 @@ const GothicDollhouseContent: React.FC = () => {
       case 'room':
       default:
         return (
-          <RoomTransition isTransitioning={transitioning}>
+          <RoomTransition>
             <CurrentRoomComponent onRoomChange={handleRoomChange} />
           </RoomTransition>
         );
@@ -478,7 +478,7 @@ const GothicDollhouseContent: React.FC = () => {
         <WeatherOverlay>
           <DayNightCycle />
           {weather.condition !== 'clear' && (
-            <WeatherEffects weather={weather.condition} intensity={weather.intensity} />
+            <WeatherEffects />
           )}
         </WeatherOverlay>
       )}

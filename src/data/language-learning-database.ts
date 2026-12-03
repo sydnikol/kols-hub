@@ -30,7 +30,7 @@ export interface Language {
   nativeName: string;
   icon: string;
   resources: string[]; // Resource IDs
-  difficulty: 'easy' | 'medium' | 'hard' | 'very-hard';
+  difficulty: 'easy' | 'medium' | 'hard' | 'very-hard' | 'varies';
   speakers: string;
   family: string;
 }

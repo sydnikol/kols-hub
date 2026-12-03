@@ -65,7 +65,7 @@ type TransitionType = 'fade' | 'slide' | 'door' | 'curtain' | 'spiral' | 'mist';
 
 interface RoomTransitionProps {
   children: React.ReactNode;
-  roomId: string;
+  roomId?: string; // optional: one caller renders transitions without a room id
   transitionType?: TransitionType;
   duration?: number;
   delay?: number;

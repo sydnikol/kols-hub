@@ -422,7 +422,7 @@ const FoodNutritionGuide: React.FC = React.memo(() => {
           <StyledChip
             key={category}
             label={category}
-            active={selectedCategory === category ? 1 : 0}
+            active={selectedCategory === category}
             onClick={() => setSelectedCategory(category)}
           />
         ))}
@@ -438,7 +438,7 @@ const FoodNutritionGuide: React.FC = React.memo(() => {
             key={level}
             label={level.charAt(0).toUpperCase() + level.slice(1)}
             icon={level !== 'All' ? getEnergyIcon(level) : undefined}
-            active={selectedEnergyLevel === level ? 1 : 0}
+            active={selectedEnergyLevel === level}
             onClick={() => setSelectedEnergyLevel(level)}
           />
         ))}

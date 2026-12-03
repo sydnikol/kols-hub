@@ -249,7 +249,7 @@ class UnifiedFinanceEcosystem {
   // TRANSACTIONS
   // -------------------------------------------------------------------------
 
-  async addTransaction(transaction: Omit<Transaction, 'id' | 'createdAt'>): Promise<Transaction> {
+  async addTransaction(transaction: Omit<Transaction, 'id' | 'createdAt' | 'date'> & { date?: Date }): Promise<Transaction> {
     const record: Transaction = {
       ...transaction,
       id: `txn-${Date.now()}`,

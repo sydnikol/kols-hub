@@ -1,4 +1,4 @@
-import { WardrobeItem, Outfit, WearLog, Plan } from '../models/WardrobeModels';
+import { WardrobeItem, Outfit, WearLog, Plan } from '../../models/adaptive/WardrobeModels';
 
 export class WardrobeComfortService {
   private wardrobeItems: Map<string, WardrobeItem>;

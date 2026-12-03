@@ -215,7 +215,7 @@ const StudyControls = styled(Box)({
 });
 
 // Helper function to get suit icon
-const getSuitIcon = (suit: Suit): React.ReactNode => {
+const getSuitIcon = (suit: Suit): React.ReactElement => {
   switch (suit) {
     case 'major': return <Star size={16} />;
     case 'wands': return <Flame size={16} />;

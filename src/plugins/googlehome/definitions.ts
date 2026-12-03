@@ -3,6 +3,8 @@
  * Provides voice control and smart home capabilities
  */
 
+import type { PluginListenerHandle } from '@capacitor/core';
+
 export interface VoiceCommand {
   command: string;
   parameters?: Record<string, any>;
@@ -95,7 +97,7 @@ export interface GoogleHomePlugin {
   addListener(
     eventName: 'voiceCommand',
     listenerFunc: (data: VoiceCommand) => void
-  ): Promise<void>;
+  ): Promise<PluginListenerHandle>;
 
   /**
    * Listen for device state changes
@@ -103,7 +105,7 @@ export interface GoogleHomePlugin {
   addListener(
     eventName: 'deviceStateChanged',
     listenerFunc: (data: { deviceId: string; state: any }) => void
-  ): Promise<void>;
+  ): Promise<PluginListenerHandle>;
 
   /**
    * Remove all listeners

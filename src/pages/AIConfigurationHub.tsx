@@ -396,7 +396,7 @@ export const AIConfigurationHub: React.FC = () => {
             <div className="flex items-center justify-between mb-2">
               <Zap className="w-8 h-8 text-blue-400" />
               <span className="text-3xl font-bold text-blue-300">
-                {openaiStats ? Object.values(openaiStats).reduce((sum, stat) =>
+                {openaiStats ? Object.values(openaiStats).reduce<number>((sum, stat) =>
                   sum + (typeof stat === 'object' && stat !== null ? (stat.calls || 0) : 0), 0
                 ) : 0}
               </span>

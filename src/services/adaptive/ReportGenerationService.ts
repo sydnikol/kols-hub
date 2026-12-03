@@ -1,4 +1,4 @@
-import { WearableData, HealthPortalData } from '../types';
+import { WearableData, HealthPortalData } from '../../types/adaptive-types';
 
 export class ReportGenerationService {
   async generateDoctorReport(

@@ -1,4 +1,5 @@
 import { WebPlugin } from '@capacitor/core';
+import type { PluginListenerHandle } from '@capacitor/core';
 import type { WearOSPlugin, HealthData } from './definitions';
 
 export class WearOSWeb extends WebPlugin implements WearOSPlugin {
@@ -44,8 +45,9 @@ export class WearOSWeb extends WebPlugin implements WearOSPlugin {
   async addListener(
     eventName: 'healthData' | 'connectionStatus',
     listenerFunc: (data: any) => void
-  ): Promise<void> {
+  ): Promise<PluginListenerHandle> {
     console.log('Listener not available on web:', eventName);
+    return { remove: async () => {} };
   }
 
   async removeAllListeners(): Promise<void> {

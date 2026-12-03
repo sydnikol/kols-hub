@@ -10,7 +10,7 @@ import {
   Sparkles, Heart, Briefcase, Brain, Leaf, Sunrise, Star, Moon, Sun,
   Shuffle, RotateCcw, X, BookOpen, Clock, Calendar, Flame, Droplets,
   Wind, Mountain, Feather, Eye, Shield, Compass, Crown, Gem, Key,
-  Flower2, Bird, Butterfly, TreePine, Waves, Cloud, Lightning, Rainbow
+  Flower2, Bird, Bug as Butterfly, TreePine, Waves, Cloud, Zap as Lightning, Rainbow
 } from 'lucide-react';
 import { GothicCard } from '../gothic/GothicCard';
 import { GothicButton } from '../gothic/GothicButton';
@@ -61,7 +61,7 @@ export interface OracleCard {
 const categoryConfig: Record<OracleCategory, {
   name: string;
   color: string;
-  icon: React.ReactNode;
+  icon: React.ReactElement;
   description: string;
 }> = {
   love: {

@@ -41,6 +41,7 @@ export interface AvatarOutfit {
 
 // Avatar appearance state with real clothes
 export interface AvatarWardrobeState {
+  id?: string; // storage key ('current') written by setCurrentOutfit
   currentOutfit: AvatarOutfit | null;
   savedOutfits: AvatarOutfit[];
   preferences: {

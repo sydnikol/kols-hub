@@ -184,7 +184,7 @@ const UnifiedDashboard: React.FC = () => {
   async function emergency() {
     const contacts = await db.emergencyContacts
       .where('isPrimary')
-      .equals(true)
+      .equals(true as any)
       .first();
     
     if (contacts) {

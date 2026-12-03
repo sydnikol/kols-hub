@@ -128,7 +128,7 @@ export const IdeasLibraryManager: React.FC = () => {
           {filteredLibraries.map(library => (
             <LibraryCard
               key={library.key}
-              library={library}
+              library={library as unknown as IdeasLibrary}
               icon={getLibraryIcon(library.key)}
               isFavorite={favorites.includes(library.key)}
               onToggleFavorite={toggleFavorite}

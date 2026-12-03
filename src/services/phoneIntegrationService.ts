@@ -347,11 +347,11 @@ class PhoneIntegrationService {
       }
 
       if (options?.isEmergency) {
-        query = db.careTeam.where('isEmergency').equals(true);
+        query = db.careTeam.where('isEmergency').equals(true as any);
       }
 
       if (options?.isFavorite) {
-        query = db.careTeam.where('isFavorite').equals(true);
+        query = db.careTeam.where('isFavorite').equals(true as any);
       }
 
       let contacts = await query.toArray();

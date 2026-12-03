@@ -16,6 +16,7 @@ export interface OpenCultureCategory {
   description: string;
   subcategories?: string[];
   itemCount?: string;
+  count?: string;
 }
 
 export interface FreeResource {
@@ -30,6 +31,10 @@ export interface FreeResource {
   features: string[];
   icon: string;
   source: 'openculture' | 'other';
+  // Fields read by OpenCulturePage:
+  type?: string;
+  topics?: string[];
+  isFree?: boolean;
 }
 
 // ============================================================================

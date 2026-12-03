@@ -96,7 +96,7 @@ export const UserProfile: React.FC<UserProfileProps> = ({
             <Mail className="w-4 h-4 text-pink-500" />
             <span className="text-sm">{user.email}</span>
             {user.emailVerified && (
-              <Shield className="w-4 h-4 text-green-500" title="Email verified" />
+              <span title="Email verified"><Shield className="w-4 h-4 text-green-500" /></span>
             )}
           </div>
 

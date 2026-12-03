@@ -149,7 +149,7 @@ const ActionButton = styled(Box)<{ disabled?: boolean }>(({ disabled }) => ({
   },
 }));
 
-const StatChangeIndicator = styled(Typography)<{ positive: boolean }>(({ positive }) => ({
+const StatChangeIndicator = styled(Typography)<{ positive: boolean; component?: React.ElementType }>(({ positive }) => ({
   color: positive ? '#10b981' : '#ef4444',
   fontSize: '0.85rem',
   fontWeight: 600,

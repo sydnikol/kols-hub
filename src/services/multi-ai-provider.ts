@@ -59,6 +59,7 @@ export interface AIConfig {
   inworld?: {
     apiKey: string;
     workspaceId?: string;
+    model?: string;
   };
 }
 
@@ -480,7 +481,7 @@ class MultiAIProviderService {
    * Select optimal provider based on task type
    */
   private selectOptimalProvider(type: string): AIProvider[] {
-    const strategies = {
+    const strategies: { [key: string]: AIProvider[] } = {
       // Bulk content: Use cheapest (DeepSeek)
       youtube: ['deepseek', 'inworld', 'openai', 'claude', 'augment'],
       tiktok: ['deepseek', 'inworld', 'openai', 'claude', 'augment'],
@@ -524,7 +525,7 @@ class MultiAIProviderService {
 
     const providerPricing = pricing[provider];
     const model = this.config[provider]?.model || Object.keys(providerPricing)[0];
-    const prices = providerPricing[model as keyof typeof providerPricing] || { input: 0.15 / 1000000, output: 0.60 / 1000000 };
+    const prices = (providerPricing as Record<string, { input: number; output: number }>)[model] || { input: 0.15 / 1000000, output: 0.60 / 1000000 };
 
     return (inputTokens * prices.input) + (outputTokens * prices.output);
   }

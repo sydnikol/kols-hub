@@ -805,13 +805,13 @@ const SpoonTracker: React.FC = () => {
                       </div>
                       <div className="flex items-center gap-2">
                         {day.isFlareDay && (
-                          <Flame className="w-4 h-4 text-orange-400" title="Flare day" />
+                          <span title="Flare day"><Flame className="w-4 h-4 text-orange-400" /></span>
                         )}
                         {day.didCrash && (
-                          <Zap className="w-4 h-4 text-red-400" title="Crashed" />
+                          <span title="Crashed"><Zap className="w-4 h-4 text-red-400" /></span>
                         )}
                         {day.usedSpoons <= day.maxSpoons * 0.6 && (
-                          <Heart className="w-4 h-4 text-green-400" title="Paced well" />
+                          <span title="Paced well"><Heart className="w-4 h-4 text-green-400" /></span>
                         )}
                       </div>
                     </div>

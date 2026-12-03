@@ -1,4 +1,4 @@
-import { WearableData, HealthPortalData, AICompanionMessage } from '../types';
+import { WearableData, HealthPortalData, AICompanionMessage } from '../../types/adaptive-types';
 
 export class DataPersistenceService {
   private dbName: string = 'AdaptiveSupportHub';

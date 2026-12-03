@@ -130,7 +130,7 @@ export const ALL_APPS: AppResource[] = [
 // CATEGORIES
 // ============================================================================
 
-const CATEGORIES = [
+export const CATEGORIES = [
   { id: 'all', name: 'All Apps', icon: '🌐' },
   { id: 'productivity', name: 'Productivity', icon: '📋' },
   { id: 'communication', name: 'Communication', icon: '💬' },

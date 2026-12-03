@@ -56,8 +56,10 @@ export interface PainRecord {
 }
 
 export interface MoodRecord {
-  id?: number;
+  id?: number | string;
   timestamp: Date;
+  date?: string; // ISO date string written by module-orchestrator check-ins
+  source?: string; // originating module, written by module-orchestrator
   mood: string;
   energy: number; // spoons
   anxiety?: number; // 1-10
@@ -211,12 +213,16 @@ export interface PatternInsight {
 }
 
 export interface Task {
-  id?: number;
+  id?: number | string;
   title: string;
   description?: string;
   completed: boolean;
-  priority?: 'low' | 'medium' | 'high';
-  dueDate?: Date;
+  completedAt?: string;
+  category?: string; // written by module-orchestrator event handlers
+  relatedTo?: string; // e.g. 'course:<id>' from module-orchestrator
+  estimatedTime?: number; // minutes, from module-orchestrator
+  priority?: 'low' | 'medium' | 'high' | 'normal';
+  dueDate?: Date | string;
   createdAt: Date;
 }
 
@@ -478,6 +484,14 @@ export class KolDatabase extends Dexie {
   expenses!: Table<ExpenseRecord>;
   claudeConversations!: Table<ClaudeConversationRecord>;
   claudeMemories!: Table<ClaudeMemory>;
+  // Tables referenced by QuickHealthCheckIn (bodyWeather), the unified
+  // wardrobe page (outfits, styleGoals, wishlist) and the module
+  // orchestrator (moods) that were never declared on the class:
+  bodyWeather!: Table<any>;
+  outfits!: Table<any>;
+  styleGoals!: Table<any>;
+  wishlist!: Table<any>;
+  moods!: Table<any>;
 
   constructor() {
     super('KolDatabase');

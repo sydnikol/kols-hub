@@ -914,7 +914,7 @@ class UnifiedHealthEcosystem {
         type: 'income',
         category: 'Insurance Reimbursement',
         amount: claim.amountCovered,
-        description: `Insurance claim ${claim.claimNumber || claim.id}`,
+        description: `Insurance claim ${claim.claimNumber || (claim as { id?: string }).id}`,
         linkedTo: { type: 'insurance_claim', id: record.id }
       });
     }

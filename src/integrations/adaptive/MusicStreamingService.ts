@@ -1,4 +1,4 @@
-import { MusicTrack } from '../types';
+import { MusicTrack } from '../../types/adaptive-types';
 
 export class MusicStreamingService {
   private playlists: Map<string, MusicTrack[]>;

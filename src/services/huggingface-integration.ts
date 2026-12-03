@@ -141,9 +141,10 @@ interface InferenceRequest {
   };
 }
 
-interface InferenceResult {
-  [key: string]: any;
-}
+// The HuggingFace inference API returns either a single result object or
+// an array of results depending on the task; the task methods below handle
+// both shapes (Array.isArray checks), so the type covers both.
+type InferenceResult = any; // HF responses vary per task (object or array); the task methods narrow the shape they need
 
 interface TextGenerationParams {
   max_new_tokens?: number;

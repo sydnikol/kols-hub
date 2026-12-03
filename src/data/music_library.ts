@@ -47,7 +47,31 @@ export type Mood =
   | 'haunting'
   | 'chill'
   | 'focus'
-  | 'sleep';
+  | 'sleep'
+  // Values used by the library data below (added so the seed data type-checks):
+  | 'dramatic'
+  | 'intense'
+  | 'nostalgic'
+  | 'groovy'
+  | 'confident'
+  | 'celebratory'
+  | 'playful'
+  | 'joyful'
+  | 'passionate'
+  | 'hypnotic'
+  | 'emotional'
+  | 'spiritual'
+  | 'social'
+  | 'hopeful'
+  | 'exotic'
+  | 'edgy'
+  | 'political'
+  | 'optimistic'
+  | 'motivational'
+  | 'majestic'
+  | 'empowering'
+  | 'cool'
+  | 'apologetic';
 
 export type PlaylistMood = 'Gothic' | 'Chill' | 'Energetic' | 'Focus' | 'Sleep' | 'Romantic';
 

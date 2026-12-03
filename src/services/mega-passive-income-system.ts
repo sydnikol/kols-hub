@@ -6,7 +6,7 @@
  * Money goes where you can access it
  */
 
-import { incomeWithdrawalSystem } from './income-withdrawal-system';
+import { withdrawalSystem as incomeWithdrawalSystem } from './income-withdrawal-system';
 
 export interface IncomeStream {
   id: string;

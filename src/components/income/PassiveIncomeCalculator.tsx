@@ -292,7 +292,7 @@ const PassiveIncomeCalculator: React.FC = React.memo(() => {
   const [selectedIdea, setSelectedIdea] = useState<PassiveIncomeIdea | null>(null);
   const [dialogOpen, setDialogOpen] = useState(false);
 
-  const ideas: PassiveIncomeIdea[] = kolPassiveIdeas;
+  const ideas: PassiveIncomeIdea[] = kolPassiveIdeas as unknown as PassiveIncomeIdea[]; // JSON seed; kind values are exactly the union members
 
   // Filter ideas based on search and kind
   const filteredIdeas = useMemo(() => {

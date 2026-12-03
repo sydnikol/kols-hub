@@ -18,6 +18,7 @@ const shimmerBorder = keyframes`
 
 interface GothicButtonProps extends Omit<BoxProps, 'variant'> {
   variant?: 'primary' | 'secondary' | 'accent' | 'ghost' | 'danger';
+  fullWidth?: boolean;
   glowing?: boolean;
   ornate?: boolean;
   size?: 'small' | 'medium' | 'large';

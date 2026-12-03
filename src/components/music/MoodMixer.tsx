@@ -35,6 +35,7 @@ import {
   Headphones,
   Brain,
   Flame,
+  type LucideIcon,
 } from 'lucide-react';
 import { GothicCard } from '../gothic/GothicCard';
 import { GothicButton } from '../gothic/GothicButton';
@@ -73,14 +74,14 @@ interface MoodMixerProps {
 interface Activity {
   id: string;
   name: string;
-  icon: React.FC<{ size?: number; color?: string }>;
+  icon: LucideIcon;
   color: string;
 }
 
 interface TimeOfDay {
   id: string;
   name: string;
-  icon: React.FC<{ size?: number; color?: string }>;
+  icon: LucideIcon;
   color: string;
   hours: [number, number];
 }

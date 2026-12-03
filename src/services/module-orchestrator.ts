@@ -41,7 +41,23 @@ export type ModuleEvent =
   | 'education:lesson-completed'
   | 'crisis:emergency-triggered'
   | 'food:meal-logged'
-  | 'wardrobe:outfit-chosen';
+  | 'wardrobe:outfit-chosen'
+  // Events emitted by module integrations (e.g. dnd-integration) that were
+  // missing from this union:
+  | 'automation:backup-created'
+  | 'dnd:achievement-unlocked'
+  | 'dnd:character-created'
+  | 'dnd:character-died'
+  | 'dnd:combat-ended'
+  | 'dnd:combat-started'
+  | 'dnd:exploration-started'
+  | 'dnd:export-session-log'
+  | 'dnd:level-up'
+  | 'dnd:location-changed'
+  | 'dnd:quest-completed'
+  | 'dnd:session-ended'
+  | 'dnd:session-scheduled'
+  | 'dnd:session-started';
 
 export interface EventPayload {
   module: string;
@@ -49,6 +65,10 @@ export interface EventPayload {
   data: any;
   timestamp: string;
   priority: 'low' | 'normal' | 'high' | 'critical';
+  // Some listeners read event-specific fields directly off the payload;
+  // the index signature keeps those accesses type-checking without
+  // changing any runtime behavior.
+  [key: string]: any;
 }
 
 export interface ModuleReaction {
@@ -245,6 +265,7 @@ export class ModuleOrchestrator {
         if (db.mood) {
           await db.mood.add({
             id: crypto.randomUUID(),
+            timestamp: new Date(),
             date: new Date().toISOString().split('T')[0],
             mood: inferredMood,
             energy: songData.energy || 5,
@@ -325,7 +346,8 @@ export class ModuleOrchestrator {
             priority: 'normal',
             completed: false,
             relatedTo: `course:${courseId}`,
-            estimatedTime: nextLesson.duration || 30
+            estimatedTime: nextLesson.duration || 30,
+            createdAt: new Date()
           });
         }
       }

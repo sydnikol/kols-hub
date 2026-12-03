@@ -17,7 +17,8 @@ import {
   CreditCard,
   ArrowUpRight,
   Filter,
-  Search
+  Search,
+  QrCode
 } from 'lucide-react';
 import PaymentPlatformCard from '../components/income/PaymentPlatformCard';
 import PaymentPlatformService, { PaymentPlatform } from '../services/paymentPlatformService';

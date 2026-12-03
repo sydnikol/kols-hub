@@ -298,26 +298,18 @@ const BreathingExercise: React.FC = () => {
       totalSessions: completions.length,
       totalCycles: completions.reduce((acc, c) => acc + c.cycles, 0),
       favoritePattern: completions.length > 0
-        ? breathingPatterns.find(
-            (p) =>
-              p.id ===
-              completions.reduce(
-                (acc, c) => {
-                  acc[c.patternId] = (acc[c.patternId] || 0) + 1;
-                  return acc;
-                },
-                {} as Record<string, number>
-              ) &&
-              Object.entries(
-                completions.reduce(
-                  (acc, c) => {
-                    acc[c.patternId] = (acc[c.patternId] || 0) + 1;
-                    return acc;
-                  },
-                  {} as Record<string, number>
-                )
-              ).sort((a, b) => b[1] - a[1])[0]?.[0]
-          )?.name || 'None'
+        ? breathingPatterns.find((p) => {
+            // Most frequently completed pattern id
+            const counts = completions.reduce(
+              (acc, c) => {
+                acc[c.patternId] = (acc[c.patternId] || 0) + 1;
+                return acc;
+              },
+              {} as Record<string, number>
+            );
+            const topPatternId = Object.entries(counts).sort((a, b) => b[1] - a[1])[0]?.[0];
+            return p.id === topPatternId;
+          })?.name || 'None'
         : 'None',
     };
   };

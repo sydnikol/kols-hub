@@ -1,6 +1,6 @@
 import axios from 'axios';
-import { WearableData } from '../types';
-import { config } from '../config';
+import { WearableData } from '../../types/adaptive-types';
+import { config } from '../../config/adaptive-config';
 
 export class WearableIntegration {
   private fitbitTokens: Map<string, { accessToken: string; refreshToken: string }>;

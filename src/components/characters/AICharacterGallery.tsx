@@ -381,7 +381,7 @@ const AICharacterGallery: React.FC = () => {
   const [favorites, setFavorites] = useState<Set<string>>(new Set());
   const [activeCharacters, setActiveCharacters] = useState<Set<string>>(new Set());
 
-  const characters: AICharacter[] = charactersData.characters;
+  const characters: AICharacter[] = charactersData.characters as unknown as AICharacter[]; // JSON data shape drifts slightly from AICharacter (e.g. a 'scenario Contexts' key)
 
   // Filtered characters with useMemo
   const filteredCharacters = useMemo(() => {

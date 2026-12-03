@@ -185,7 +185,8 @@ export const PassiveIncomeEngine: React.FC = () => {
     const categories = Array.from(new Set(ideasList.map(i => i.category)));
     const avgSpoons = ideasList.reduce((sum, i) => sum + i.spoonCost, 0) / ideasList.length;
     
-    setStats({
+    setStats(prev => ({
+      ...prev, // keep dailyIncome/autoCollect fields the stats object declares
       totalIdeas: ideasList.length,
       activeStreams: ideasList.filter(i => i.status === 'earning').length,
       monthlyIncome: ideasList.filter(i => i.status === 'earning')
@@ -193,7 +194,7 @@ export const PassiveIncomeEngine: React.FC = () => {
       totalIncome: 0, // Calculate from actual streams
       avgSpoonCost: Math.round(avgSpoons * 10) / 10,
       categories
-    });
+    }));
   };
 
   const filteredIdeas = ideas.filter(idea => {

@@ -9,6 +9,9 @@ import { googleSyncService } from './googleSyncService';
 export interface ClothingItem {
   id: string;
   photoUrl: string;
+  // Fields read by UnifiedFashionWardrobePage:
+  name?: string;
+  photo?: string;
   googlePhotoId?: string;
   category: 'top' | 'bottom' | 'dress' | 'outerwear' | 'shoes' | 'accessory' | 'other';
   subcategory?: string; // e.g., 't-shirt', 'jeans', 'sneakers'
@@ -16,6 +19,7 @@ export interface ClothingItem {
   season?: 'spring' | 'summer' | 'fall' | 'winter' | 'all-season';
   style?: string[]; // e.g., 'casual', 'formal', 'gothic', 'punk'
   favorite?: boolean;
+  favorited?: boolean; // read/written by UnifiedFashionWardrobePage
   tags?: string[];
   lastWorn?: Date;
   addedDate: Date;

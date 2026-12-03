@@ -1,6 +1,41 @@
 // Comprehensive Seed Data Loader - Populates ALL modules with realistic data
 import { MegaPassiveIncomeSystem } from '../services/mega-passive-income-system';
 
+// The seed-data shape names used by the interfaces below were referenced but
+// never defined or imported anywhere in the repo. They are declared here as
+// permissive record types so the seed data (plain object literals) type-checks
+// without any runtime change.
+type SeedRecord = Record<string, any>;
+type APIKey = SeedRecord;
+type Activity = SeedRecord;
+type Appointment = SeedRecord;
+type Automation = SeedRecord;
+type Campaign = SeedRecord;
+type Celebration = SeedRecord;
+type Character = SeedRecord;
+type DeviceHistory = SeedRecord;
+type ERVisit = SeedRecord;
+type Expense = SeedRecord;
+type GameSession = SeedRecord;
+type Goal = SeedRecord;
+type GroundingLog = SeedRecord;
+type IntegrationConnection = SeedRecord;
+type InventoryItem = SeedRecord;
+type Medication = SeedRecord;
+type MoodEntry = SeedRecord;
+type Note = SeedRecord;
+type Project = SeedRecord;
+type Scene = SeedRecord;
+type SmartDevice = SeedRecord;
+type SymptomLog = SeedRecord;
+type SyncHistory = SeedRecord;
+type Task = SeedRecord;
+type TaxRecord = SeedRecord;
+type Transaction = SeedRecord;
+type Trigger = SeedRecord;
+type VitalReading = SeedRecord;
+type Withdrawal = SeedRecord;
+
 export interface SeedData {
   health: HealthSeedData;
   finance: FinanceSeedData;

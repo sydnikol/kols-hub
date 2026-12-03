@@ -617,7 +617,7 @@ class CourseraIntegrationService {
 
   async getLearningHistory(): Promise<LearningHistory | null> {
     const enrollments = await this.getEnrollments();
-    const specializationEnrollments = await getSpecializationEnrollments();
+    const specializationEnrollments = await this.getSpecializationEnrollments();
     const certificates = await this.getCertificates();
 
     if (!enrollments) return null;

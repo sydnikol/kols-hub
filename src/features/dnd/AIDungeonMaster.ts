@@ -101,7 +101,7 @@ export class AIDungeonMaster {
           {
             id: crypto.randomUUID(),
             name: 'Ancient Journal',
-            type: 'misc',
+            type: 'misc' as const,
             description: 'A weathered journal with cryptic clues',
             quantity: 1,
             weight: 0.5,

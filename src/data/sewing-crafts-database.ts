@@ -43,6 +43,9 @@ export interface SewingSoftware {
   platforms: string[];
   isOpenSource: boolean;
   pricing: 'free' | 'freemium';
+  // Fields read by SewingCraftsPage:
+  tutorialUrl?: string;
+  isFree?: boolean;
 }
 
 export type SewingCategory =

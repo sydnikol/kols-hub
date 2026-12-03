@@ -162,7 +162,7 @@ const SewingCraftsPage: React.FC = () => {
                     <p className="text-sm text-gray-400 mb-2">{software.description}</p>
                     <div className="flex flex-wrap gap-1 mb-3">
                       <span className="text-xs bg-gray-700 text-gray-300 px-2 py-0.5 rounded">
-                        {software.platform}
+                        {software.platforms.join(', ')}
                       </span>
                       {software.features.slice(0, 2).map((f, i) => (
                         <span key={i} className="text-xs bg-purple-900/50 text-purple-300 px-2 py-0.5 rounded">

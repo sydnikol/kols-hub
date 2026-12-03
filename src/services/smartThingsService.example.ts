@@ -167,7 +167,7 @@ async function scenesExample() {
     devices: [
       ...lights.map(light => ({
         deviceId: light.deviceId,
-        capability: 'switch',
+        capability: 'switch' as const,
         command: 'off',
       })),
     ],

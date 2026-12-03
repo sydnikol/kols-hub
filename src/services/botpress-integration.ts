@@ -131,6 +131,7 @@ interface File {
   id: string;
   key: string;
   url: string;
+  name?: string; // read by uploadFile() for the uploaded file's name
   tags: Record<string, string>;
   index: number;
   expiresAt: string | null;

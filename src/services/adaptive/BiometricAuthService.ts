@@ -1,4 +1,4 @@
-import { BiometricAuth } from '../types';
+import { BiometricAuth } from '../../types/adaptive-types';
 import * as crypto from 'crypto';
 
 export class BiometricAuthService {

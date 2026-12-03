@@ -31,8 +31,8 @@ const loadService = async (path: string, exportName: string) => {
 export class AppInitializer {
   private static instance: AppInitializer;
   private isInitialized = false;
-  private syncManager: SyncManager | null = null;
-  private passiveIncomeOrchestrator: PassiveIncomeOrchestrator | null = null;
+  private syncManager: any = null;
+  private passiveIncomeOrchestrator: any = null;
 
   private constructor() {}
 
@@ -307,14 +307,14 @@ export class AppInitializer {
   /**
    * Get Sync Manager instance
    */
-  getSyncManager(): SyncManager | null {
+  getSyncManager(): any {
     return this.syncManager;
   }
 
   /**
    * Get Passive Income Orchestrator instance
    */
-  getPassiveIncomeOrchestrator(): PassiveIncomeOrchestrator | null {
+  getPassiveIncomeOrchestrator(): any {
     return this.passiveIncomeOrchestrator;
   }
 

@@ -513,7 +513,7 @@ export class MaxAutomationSystem {
 
           const topCategory = Object.entries(categoryTotals).sort((a: any, b: any) => b[1] - a[1])[0];
           if (topCategory) {
-            console.log(`📊 Top spending category: ${topCategory[0]} ($${topCategory[1].toFixed(2)})`);
+            console.log(`📊 Top spending category: ${topCategory[0]} ($${(topCategory[1] as number).toFixed(2)})`);
           }
         }
       },

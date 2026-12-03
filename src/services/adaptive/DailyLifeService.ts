@@ -12,7 +12,7 @@ import {
   Handbook,
   MediaAutomation,
   BodyWeatherEntry,
-} from '../models/DailyLifeModels';
+} from '../../models/adaptive/DailyLifeModels';
 
 export class DailyLifeService {
   private rituals: Map<string, Ritual>;

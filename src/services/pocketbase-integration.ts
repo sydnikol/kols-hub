@@ -61,7 +61,7 @@ interface Collection {
   createRule?: string;
   updateRule?: string;
   deleteRule?: string;
-  options?: Record<string, any>;
+  options?: { [key: string]: any };
 }
 
 interface SchemaField {
@@ -138,7 +138,7 @@ interface LogRequest {
   remoteIp: string;
   referer: string;
   userAgent: string;
-  meta: Record<string, any>;
+  meta: { [key: string]: any };
   created: string;
   updated: string;
 }
@@ -620,7 +620,7 @@ class PocketBaseIntegrationService {
   /**
    * Get file URL
    */
-  getFileUrl(record: Record, filename: string, queryParams?: Record<string, string>): string {
+  getFileUrl(record: Record, filename: string, queryParams?: { [key: string]: string }): string {
     if (!this.isConfigured()) return '';
 
     const params = queryParams

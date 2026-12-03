@@ -23,6 +23,7 @@ import {
   Thermometer,
   Camera,
   Power,
+  X,
 } from 'lucide-react';
 import { DeviceCard } from '../components/smarthome/DeviceCard';
 import { AutomationBuilder } from '../components/smarthome/AutomationBuilder';

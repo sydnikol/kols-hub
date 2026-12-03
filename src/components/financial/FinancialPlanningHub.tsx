@@ -199,7 +199,7 @@ const DialogContentStyled = styled(DialogContent)({
 });
 
 // Category Icons Mapping
-const categoryIcons: Record<string, React.ReactNode> = {
+const categoryIcons: Record<string, React.ReactElement> = {
   'Debt Strategies': <CreditCard size={24} />,
   'Income Planning': <TrendingUp size={24} />,
   'Saving Systems': <PiggyBank size={24} />,

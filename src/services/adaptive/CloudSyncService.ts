@@ -1,4 +1,4 @@
-import { CloudSyncConfig } from '../types';
+import { CloudSyncConfig } from '../../types/adaptive-types';
 import * as crypto from 'crypto';
 
 export class CloudSyncService {

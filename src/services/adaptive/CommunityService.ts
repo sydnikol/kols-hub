@@ -1,4 +1,4 @@
-import { CommunityPost } from '../types';
+import { CommunityPost } from '../../types/adaptive-types';
 
 export class CommunityService {
   private posts: Map<string, CommunityPost>;

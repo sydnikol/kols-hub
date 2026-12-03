@@ -44,7 +44,7 @@ export interface AvatarDisplayProps {
   enableRotation?: boolean;
   enableZoom?: boolean;
   mood?: 'neutral' | 'happy' | 'thinking' | 'excited' | 'mysterious' | 'sad' | 'angry' | 'curious';
-  expression?: 'idle' | 'curious' | 'confident' | 'thinking';
+  expression?: string; // component applies poses by string match with a default
   showControls?: boolean;
   backgroundColor?: 'transparent' | 'dark' | 'light' | string;
 }

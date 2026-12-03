@@ -1,6 +1,6 @@
 import Anthropic from '@anthropic-ai/sdk';
-import { AICompanionMessage } from '../types';
-import { config } from '../config';
+import { AICompanionMessage } from '../../types/adaptive-types';
+import { config } from '../../config/adaptive-config';
 
 export class AICompanionService {
   private client: Anthropic;

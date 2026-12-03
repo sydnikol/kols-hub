@@ -511,7 +511,7 @@ class AIPhoneConnectorService {
             description: `Integrate ${app.appName} to sync ${app.dataTypes.join(', ')} automatically`,
             priority,
             category: app.category,
-            action: async () => await this.connectApp(app.id),
+            action: async () => { await this.connectApp(app.id); },
             dismissed: false,
             createdAt: Date.now(),
           });

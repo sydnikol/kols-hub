@@ -74,7 +74,7 @@ export interface ClothingItem {
   season: ('spring' | 'summer' | 'fall' | 'winter')[];
   occasion: ('casual' | 'work' | 'formal' | 'athletic' | 'sleep' | 'lounge')[];
   style: string[];
-  condition: 'new' | 'like_new' | 'good' | 'fair' | 'worn';
+  condition: 'new' | 'like_new' | 'good' | 'fair' | 'worn' | 'poor';
   purchaseDate?: Date;
   purchasePrice?: number;
   currentValue?: number;

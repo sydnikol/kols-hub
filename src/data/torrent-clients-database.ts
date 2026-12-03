@@ -17,7 +17,7 @@ export interface TorrentClient {
   isOpenSource: boolean;
   hasWebUI: boolean;
   icon: string;
-  category: 'main' | 'lightweight' | 'specialized' | 'web-based';
+  category: 'main' | 'lightweight' | 'specialized' | 'web-based' | 'mobile';
 }
 
 export const TORRENT_CLIENTS: TorrentClient[] = [

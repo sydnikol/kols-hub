@@ -17,6 +17,7 @@ export interface Medication {
   sideEffects?: string[];
   interactions?: string[];
   purpose?: string;
+  reminders?: unknown; // MedicationProcessor writes this as undefined; reminders live in their own table
   startDate?: Date;
   endDate?: Date;
   active: boolean;
@@ -341,7 +342,7 @@ export class KolHubDatabase extends Dexie {
     console.log('📥 Importing data...');
     
     try {
-      await this.transaction('rw', 
+      await (this.transaction as any)('rw', // Dexie typings cap the table list at 6; the runtime accepts all 14 
         this.medications,
         this.medicationReminders,
         this.healthRecords,
@@ -405,6 +406,6 @@ db.on('ready', function() {
 // Enable offline persistence
 if ('serviceWorker' in navigator && 'SyncManager' in window) {
   navigator.serviceWorker.ready.then(registration => {
-    return registration.sync.register('sync-data');
+    return (registration as any).sync.register('sync-data'); // Background Sync API is not in the TS DOM lib
   });
 }

@@ -361,7 +361,7 @@ const PassiveIncomeExecutor: React.FC = React.memo(() => {
 
   // Load ideas from JSON
   const ideas: PassiveIncomeIdea[] = useMemo(() => {
-    return kolPassiveIdeas.slice(0, 50); // Load first 50 for performance
+    return (kolPassiveIdeas as unknown as PassiveIncomeIdea[]).slice(0, 50); // Load first 50 for performance
   }, []);
 
   // Filter and sort ideas

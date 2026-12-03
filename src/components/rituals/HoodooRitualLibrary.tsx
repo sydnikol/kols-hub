@@ -533,7 +533,7 @@ const HoodooRitualLibrary: React.FC = React.memo(() => {
             key={category}
             label={category === 'All' ? 'All' : category.split('_').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ')}
             icon={category !== 'All' ? getCategoryIcon(category) : undefined}
-            active={selectedCategory === category ? 1 : 0}
+            active={selectedCategory === category}
             onClick={() => setSelectedCategory(category)}
           />
         ))}
@@ -549,7 +549,7 @@ const HoodooRitualLibrary: React.FC = React.memo(() => {
             key={timing}
             label={timing === 'All' ? 'All' : formatTiming(timing)}
             icon={timing !== 'All' ? getTimingIcon(timing) : undefined}
-            active={selectedTiming === timing ? 1 : 0}
+            active={selectedTiming === timing}
             onClick={() => setSelectedTiming(timing)}
           />
         ))}

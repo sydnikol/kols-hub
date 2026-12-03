@@ -135,7 +135,7 @@ const AvatarWardrobeSelector: React.FC<AvatarWardrobeSelectorProps> = ({
     if (item.category === 'accessory') {
       return (selectedOutfit.accessories || []).some(a => a.id === item.id);
     }
-    return selectedOutfit[item.category as keyof typeof selectedOutfit]?.id === item.id;
+    return (selectedOutfit[item.category as keyof typeof selectedOutfit] as WardrobeClothingItem | undefined)?.id === item.id;
   };
 
   // Generate AI suggestion

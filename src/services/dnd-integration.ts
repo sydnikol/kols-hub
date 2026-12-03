@@ -3,7 +3,7 @@
  * Connects D&D gameplay with other app modules
  */
 
-import { moduleOrchestrator } from './module-orchestrator';
+import { moduleOrchestrator, type EventPayload } from './module-orchestrator';
 import { multiRoleAI } from './ai-multi-role-assistant';
 import { smartThingsConnector, spotifyConnector } from './all-services-connector';
 import { DnDCharacter, DnDCombatEncounter, DnDQuest } from '../features/dnd/types';
@@ -203,7 +203,7 @@ export class DnDIntegration {
    */
   private setupSmartHomeIntegration() {
     // Combat atmosphere - dim lights to red
-    moduleOrchestrator.on('dnd:combat-started', async (payload: { encounter: DnDCombatEncounter }) => {
+    moduleOrchestrator.on('dnd:combat-started', async (payload: EventPayload) => {
       console.log('⚔️ Combat Started - Setting atmosphere');
 
       try {
@@ -396,7 +396,7 @@ export class DnDIntegration {
     });
 
     // Celebrate quest completions
-    moduleOrchestrator.on('dnd:quest-completed', async (payload: { quest: DnDQuest }) => {
+    moduleOrchestrator.on('dnd:quest-completed', async (payload: EventPayload) => {
       moduleOrchestrator.emit('wellness:celebration', {
         message: `Quest Completed: ${payload.quest.name}! 🎉`,
         type: 'achievement',
@@ -408,7 +408,7 @@ export class DnDIntegration {
     });
 
     // Character level up celebration
-    moduleOrchestrator.on('dnd:level-up', async (payload: { character: DnDCharacter; newLevel: number }) => {
+    moduleOrchestrator.on('dnd:level-up', async (payload: EventPayload) => {
       moduleOrchestrator.emit('wellness:celebration', {
         message: `${payload.character.name} reached Level ${payload.newLevel}! ⭐`,
         type: 'level-up'
@@ -420,7 +420,7 @@ export class DnDIntegration {
     });
 
     // Support during character death
-    moduleOrchestrator.on('dnd:character-died', async (payload: { character: DnDCharacter }) => {
+    moduleOrchestrator.on('dnd:character-died', async (payload: EventPayload) => {
       // Switch AI to therapist for support
       await multiRoleAI.switchRole('therapist');
       await multiRoleAI.chat('My D&D character just died. I\'m feeling sad about it.');

@@ -102,7 +102,7 @@ class IntegrationManager {
 
     // Finance data sync
     if (personalCapitalIntegration.isConfigured()) {
-      promises.push(personalCapitalIntegration.syncLearningData?.() || Promise.resolve());
+      promises.push((personalCapitalIntegration as any).syncLearningData?.() || Promise.resolve());
     }
 
     // Learning data sync

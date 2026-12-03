@@ -11,7 +11,7 @@ interface Message {
   timestamp: Date;
 }
 
-export default function ChronoMuseChat({ currentRoom }: { currentRoom: string }) {
+export default function ChronoMuseChat({ currentRoom }: { currentRoom?: string }) {
   const [messages, setMessages] = useState<Message[]>([
     {
       id: '1',
@@ -103,7 +103,7 @@ export default function ChronoMuseChat({ currentRoom }: { currentRoom: string })
     setIsTyping(false);
   };
 
-  const getRoomIcon = (room: string) => {
+  const getRoomIcon = (room?: string) => {
     const icons = {
       library: Book,
       studio: Palette,

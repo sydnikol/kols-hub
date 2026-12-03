@@ -1,6 +1,6 @@
 import { EventEmitter } from 'events';
-import { VoiceInteractionConfig } from '../types';
-import { config } from '../config';
+import { VoiceInteractionConfig } from '../../types/adaptive-types';
+import { config } from '../../config/adaptive-config';
 
 export class VoiceInteractionService extends EventEmitter {
   private activeStreams: Map<string, any>;
@@ -55,7 +55,7 @@ export class VoiceInteractionService extends EventEmitter {
             'Authorization': `Token ${this.deepgramApiKey}`,
             'Content-Type': 'audio/wav',
           },
-          body: audioBuffer
+          body: audioBuffer as unknown as BodyInit
         }
       );
 

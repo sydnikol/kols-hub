@@ -26,7 +26,7 @@ export interface Medication {
 }
 
 export interface MedicationReminder {
-  id: string;
+  id?: string; // optional in the stored records this is read back from
   medicationId: string;
   time: string;
   taken: boolean;

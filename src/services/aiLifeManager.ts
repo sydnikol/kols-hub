@@ -830,7 +830,7 @@ class AILifeManagerService {
         recommendations.push('Seek immediate medical attention');
       } else if (latest.bloodPressureSystolic && latest.bloodPressureSystolic > 160) {
         triggers.push('Blood pressure very high');
-        severity = severity === 'critical' ? 'critical' : 'high';
+        severity = (severity as string) === 'critical' ? 'critical' : 'high';
         recommendations.push('Rest and monitor closely');
       }
 
