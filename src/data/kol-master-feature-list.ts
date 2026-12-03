@@ -62,9 +62,8 @@ export const IDENTITY_CONTEXT = {
   location: 'Kansas City, MO',
   primaryCareSystems: ['Truman Medical Centers', "Saint Luke's"],
   chosenFamily: [
-    { name: 'Quincy', relationship: 'Partner', priority: 1 },
-    { name: "Da'Veon", relationship: 'Partner', priority: 2 },
-    { name: 'Mary Jones', relationship: 'Mother', priority: 3 }
+    { name: "Da'Veon", relationship: 'Partner', priority: 1 },
+    { name: 'Mary Jones', relationship: 'Mother', priority: 2 }
   ],
   languagePreferences: {
     primaryLanguage: 'English',
@@ -361,7 +360,6 @@ export const EMERGENCY_MODULE = {
     ]
   },
   whoToCallOrder: [
-    { name: 'Quincy', relationship: 'Partner' },
     { name: "Da'Veon", relationship: 'Partner' },
     { name: 'Mary Jones', relationship: 'Mother' }
   ],
@@ -393,7 +391,7 @@ export const CARE_TEAM_COORDINATION = {
 
 // ===== 10. PARTNER & CAREGIVER INTERFACES =====
 export const CAREGIVER_INTERFACES = {
-  separateViews: ['Quincy', "Da'Veon", 'Mom', 'Home Health Aide'],
+  separateViews: ["Da'Veon", 'Mom', 'Home Health Aide'],
   features: {
     whatHelpsWhatHarms: true,
     dailyCheckInScripts: true,
