@@ -30,12 +30,6 @@
    - Phone: 
    - Can make medical decisions: Yes/No
 
-3. **Additional Contact:**
-   - Name: Quincy
-   - Relationship: Partner
-   - Phone: 
-   - Can make medical decisions: Yes/No
-
 ### Insurance Information
 - **Primary Insurance:**
   - Company: 
