@@ -45,14 +45,6 @@
       "email": "",
       "can_make_medical_decisions": true,
       "priority": 2
-    },
-    {
-      "name": "Quincy",
-      "relationship": "Partner",
-      "phone": "",
-      "email": "",
-      "can_make_medical_decisions": true,
-      "priority": 3
     }
   ],
 
@@ -2788,8 +2780,7 @@
     "preferred_hospital": "Saint Luke's Health System or University Health affiliated facility",
     "emergency_contact_sequence": [
       "1st: Da'Veon (Partner) - medical decision maker",
-      "2nd: Mom (Mother) - medical decision maker",
-      "3rd: Quincy (Partner) - medical decision maker"
+      "2nd: Mom (Mother) - medical decision maker"
     ],
     "emergency_steps": [
       "Contact Da'Veon immediately via phone +19136388640",
