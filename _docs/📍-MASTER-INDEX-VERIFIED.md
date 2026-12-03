@@ -127,7 +127,6 @@ npm run build:ios
 
 ### Support Tools ✅
 - Personalized handbooks:
-  - Quincy (partner support)
   - Da'Veon (close friend)
   - Mom (family communication)
   - Best Friends (intimate circle)
