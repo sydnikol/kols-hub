@@ -625,7 +625,6 @@ const backupConfig = {
 ### Partner Contacts
 - Da'Veon: [Encrypted]
 - Mom: [Encrypted]
-- Quincy: [Encrypted]
 
 ---
 
