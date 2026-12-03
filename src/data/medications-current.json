@@ -95,7 +95,7 @@
   "pots_emergency_protocol": {
     "symptoms": ["Sudden dizziness", "Tachycardia (+30 bpm on standing)", "Visual changes (static, halos, blind spots)", "Pallor", "Slurred speech", "Weakness / collapse"],
     "immediate_care": ["Sit or lie down immediately", "Elevate legs", "Hydration with electrolytes", "Cool environment", "Monitor vitals", "Gradual re-standing"],
-    "emergency_protocol": ["Calm tones only", "No rushing", "Ask yes/no questions", "Provide water", "Quiet environment", "Call Quincy or Da'Veon", "If medical emergency: 911 + notify partners"]
+    "emergency_protocol": ["Calm tones only", "No rushing", "Ask yes/no questions", "Provide water", "Quiet environment", "Call Da'Veon", "If medical emergency: 911 + notify partners"]
   },
   "psychosocial_considerations": [
     "Severe medical gaslighting history",
