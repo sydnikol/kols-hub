@@ -198,7 +198,7 @@ Includes a fold-out wallet card template at the bottom that you can:
 ### Sharing Guidelines:
 - **Full access:** You, Da'Veon
 - **Medical only:** Healthcare providers
-- **Emergency only:** Mom, Quincy
+- **Emergency only:** Mom
 - **Never share:** Insurance numbers publicly
 
 ### Update Schedule:
