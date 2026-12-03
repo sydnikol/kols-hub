@@ -456,7 +456,6 @@ const HealthTracker: React.FC<HealthTrackerProps> = ({ theme }) => {
           <div>
             <p className="font-semibold text-gray-300">Emergency Contacts:</p>
             <p>DaVeon: (stored in phone)</p>
-            <p>Quincy: (stored in phone)</p>
           </div>
 
           <div>
