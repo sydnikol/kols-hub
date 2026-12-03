@@ -10,7 +10,6 @@
 **Emergency Contacts:**  
 1. Da'Veon: [PHONE]
 2. Mom: [PHONE]  
-3. Quincy: [PHONE]
 
 ### ⚠️ CRITICAL ALERTS
 ```
@@ -281,12 +280,6 @@ Phone: _____
 - Appointment advocacy
 - Emotional support
 - Meal prep when crashed
-
-**Quincy assists with:**
-- Daily check-ins
-- Symptom tracking
-- Medication reminders
-- Care coordination
 
 ---
 
