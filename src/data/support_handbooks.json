@@ -4,19 +4,6 @@
   "generated_at": "2025-11-18",
   "people": [
     {
-      "id": "quincy",
-      "label": "Quincy",
-      "how_to_help": [
-        "Placeholder support action 1.",
-        "Placeholder support action 2."
-      ],
-      "how_not_to_help": [
-        "Placeholder example of what not to do."
-      ],
-      "crisis_plan": "Placeholder crisis plan.",
-      "notes": "Replace with details from your real handbook."
-    },
-    {
       "id": "daveon",
       "label": "DaVeon",
       "how_to_help": [
