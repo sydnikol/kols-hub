@@ -495,13 +495,6 @@
     },
     "partners": [
       {
-        "id": "quincy",
-        "name": "Quincy",
-        "role": "Partner",
-        "phone": "+1-913-408-8749",
-        "notes": "Primary emergency support, financial/mental health protector"
-      },
-      {
         "id": "daveon",
         "name": "Da’Veon",
         "role": "Partner",
@@ -656,11 +649,6 @@
         ],
         "contacts": [
           {
-            "name": "Quincy",
-            "role": "Partner",
-            "phone": "+1-913-408-8749"
-          },
-          {
             "name": "Da’Veon",
             "role": "Partner",
             "phone": "+1-913-293-6589"
@@ -676,31 +664,12 @@
           "Offer water, remind to breathe.",
           "Ask YES/NO questions.",
           "Move to a quiet space if public.",
-          "Call Quincy or Da’Veon.",
+          "Call Da’Veon.",
           "If medical: Call 911 + notify contacts."
         ]
       }
     ],
     "support_handbooks": [
-      {
-        "id": "hb_quincy",
-        "audience": "Quincy",
-        "sections": [
-          {
-            "title": "Emotional Support",
-            "bullets": [
-              "Say: 'We’re in this together' or 'I’m proud of you.'",
-              "Offer grounding: soft words, eye contact, touch."
-            ]
-          },
-          {
-            "title": "Long-Distance & Travel",
-            "bullets": [
-              "Short check-ins while away; share wins; plan rituals before/after trips."
-            ]
-          }
-        ]
-      },
       {
         "id": "hb_daveon",
         "audience": "Da’Veon",
