@@ -133,7 +133,7 @@
 - Ask yes/no questions
 - Provide water
 - Quiet environment
-- Call Quincy or Da’Veon
+- Call Da’Veon
 - If medical emergency: 911 + notify partners
 
 ---
