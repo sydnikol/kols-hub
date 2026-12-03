@@ -169,7 +169,6 @@
 | # | Feature | Status | Notes |
 |---|---------|--------|-------|
 | 116 | Da'Veon support plan | 📋 PLANNED | Partner 1 |
-| 117 | Quincy support plan | 📋 PLANNED | Partner 2 |
 | 118 | Polyam relationship tracker | 📋 PLANNED | Multi-partner |
 | 119 | Long-distance rituals | 📋 PLANNED | Virtual connection |
 | 120 | Affection script library | 📋 PLANNED | Love languages |
