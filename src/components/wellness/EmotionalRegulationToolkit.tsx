@@ -300,9 +300,8 @@ const SAFE_PLAYLISTS = [
 ];
 
 const EMERGENCY_CONTACTS: EmergencyContact[] = [
-  { name: 'Quincy', relationship: 'Partner', priority: 1 },
-  { name: "Da'Veon", relationship: 'Partner', priority: 2 },
-  { name: 'Mary Jones', relationship: 'Mother', priority: 3 },
+  { name: "Da'Veon", relationship: 'Partner', priority: 1 },
+  { name: 'Mary Jones', relationship: 'Mother', priority: 2 },
 ];
 
 // ===== COMPONENT =====
