@@ -161,7 +161,6 @@
 ### Support Systems
 1. **Adaptive Support Hub**
    - Personalized handbooks for:
-     - Quincy (partner)
      - Da'Veon (partner)
      - Mom
      - Best friends
@@ -737,7 +736,7 @@ colors: {
    - Offline playback support for cached content
 
 5. **Support Tools** (100% working)
-   - Personalized handbooks (Quincy, Da'Veon, Mom, Best Friends, Community, etc.)
+   - Personalized handbooks (Da'Veon, Mom, Best Friends, Community, etc.)
    - Self-advocacy scripts (Medical, Systems, Daily, Family, Community)
    - Emergency support cards
    - Quick Glance master guide
