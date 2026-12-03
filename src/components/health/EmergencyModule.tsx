@@ -46,10 +46,9 @@ interface CrisisDebrief {
 
 // ===== EMERGENCY CONTACTS WITH PHONE NUMBERS =====
 const EMERGENCY_CONTACTS = [
-  { name: 'Quincy', relationship: 'Partner', phone: '', priority: 1, color: 'pink' },
-  { name: "Da'Veon", relationship: 'Partner', phone: '', priority: 2, color: 'purple' },
-  { name: 'Mary Jones', relationship: 'Mother', phone: '913-638-8640', priority: 3, color: 'blue' },
-  { name: '911', relationship: 'Emergency Services', phone: '911', priority: 4, color: 'red' }
+  { name: "Da'Veon", relationship: 'Partner', phone: '', priority: 1, color: 'purple' },
+  { name: 'Mary Jones', relationship: 'Mother', phone: '913-638-8640', priority: 2, color: 'blue' },
+  { name: '911', relationship: 'Emergency Services', phone: '911', priority: 3, color: 'red' }
 ];
 
 // ===== CRITICAL MEDICATIONS FOR SNAPSHOT =====
@@ -87,7 +86,7 @@ const FREEZE_PROTOCOL = {
     'Name your current location and date'
   ],
   contactSupport: [
-    'Text or call Quincy or Da\'Veon',
+    'Text or call Da\'Veon',
     'Use pre-written "I need help" message',
     'If alone, move to safe comfortable spot',
     'Wait for support before making decisions'
@@ -348,14 +347,8 @@ const EmergencyModule: React.FC = () => {
               <div className="space-y-3">
                 <div className="flex items-center justify-between bg-black/40 print:bg-gray-200 rounded-lg p-4">
                   <div>
-                    <p className="text-xl font-bold text-white print:text-black">Quincy</p>
-                    <p className="text-purple-300 print:text-gray-600">Partner (Priority 1)</p>
-                  </div>
-                </div>
-                <div className="flex items-center justify-between bg-black/40 print:bg-gray-200 rounded-lg p-4">
-                  <div>
                     <p className="text-xl font-bold text-white print:text-black">Da'Veon</p>
-                    <p className="text-purple-300 print:text-gray-600">Partner (Priority 2)</p>
+                    <p className="text-purple-300 print:text-gray-600">Partner (Priority 1)</p>
                   </div>
                 </div>
                 <div className="flex items-center justify-between bg-black/40 print:bg-gray-200 rounded-lg p-4">
@@ -512,13 +505,6 @@ const EmergencyModule: React.FC = () => {
                       ))}
                     </ul>
                     <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
-                      <button
-                        onClick={() => handleCall('', 'Quincy')}
-                        className="flex items-center justify-center gap-3 bg-pink-600 hover:bg-pink-500 text-white font-bold py-4 px-6 rounded-xl text-xl transition-colors"
-                      >
-                        <Phone className="w-6 h-6" aria-hidden="true" />
-                        Call Quincy
-                      </button>
                       <button
                         onClick={() => handleCall('', "Da'Veon")}
                         className="flex items-center justify-center gap-3 bg-purple-600 hover:bg-purple-500 text-white font-bold py-4 px-6 rounded-xl text-xl transition-colors"
@@ -1006,7 +992,7 @@ const EmergencyModule: React.FC = () => {
             </div>
             <div className="mb-4">
               <p className="font-bold">Emergency Contacts:</p>
-              <p>1. Quincy (Partner) | 2. Da'Veon (Partner) | 3. Mary Jones (Mother): 913-638-8640</p>
+              <p>1. Da'Veon (Partner) | 2. Mary Jones (Mother): 913-638-8640</p>
             </div>
             <div>
               <p className="font-bold">Preferred Hospitals: Saint Luke's or Truman Medical Centers</p>
