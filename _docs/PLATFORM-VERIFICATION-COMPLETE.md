@@ -160,7 +160,7 @@ npm run build:mobile
 - Offline playback support
 
 ✅ **Support Tools**
-- Personalized handbooks (Quincy, Da'Veon, Mom, etc.)
+- Personalized handbooks (Da'Veon, Mom, etc.)
 - Self-advocacy scripts
 - Emergency support cards
 - Quick glance guides
