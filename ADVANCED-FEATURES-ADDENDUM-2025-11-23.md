@@ -86,7 +86,7 @@
 
 **Data Includes:**
 - Patient demographics
-- Emergency contacts (Da'Veon, Mom, Quincy)
+- Emergency contacts (Da'Veon, Mom)
 - Insurance information
 - Medical history
 - Family health history
