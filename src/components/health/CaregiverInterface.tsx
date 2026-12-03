@@ -86,15 +86,6 @@ interface ShareableView {
 // ========== DEFAULT DATA ==========
 const DEFAULT_CAREGIVERS: CaregiverProfile[] = [
   {
-    id: 'quincy',
-    name: 'Quincy',
-    relationship: 'Partner',
-    type: 'partner',
-    color: 'purple',
-    isActive: true,
-    createdAt: Date.now()
-  },
-  {
     id: 'daveon',
     name: "Da'Veon",
     relationship: 'Partner',
@@ -1571,7 +1562,7 @@ const CaregiverInterface: React.FC = () => {
                   type="text"
                   value={shareForm.name}
                   onChange={(e) => setShareForm({ ...shareForm, name: e.target.value })}
-                  placeholder="e.g., Guide for Quincy"
+                  placeholder="e.g., Guide for Da'Veon"
                   className="w-full bg-black/40 border border-purple-500/30 rounded-lg px-4 py-2 text-white"
                 />
               </div>
