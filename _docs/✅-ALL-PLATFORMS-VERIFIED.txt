@@ -73,7 +73,7 @@ Status: PRODUCTION READY
       • Offline cached playback
 
    ✅ Support Tools (100%)
-      • Personalized handbooks (Quincy, Da'Veon, Mom, Friends, Community)
+      • Personalized handbooks (Da'Veon, Mom, Friends, Community)
       • Self-advocacy scripts (Medical, Systems, Daily, Family, Community)
       • Emergency support cards
       • Quick Glance master guide
