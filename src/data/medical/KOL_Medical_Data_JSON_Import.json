@@ -27,13 +27,6 @@
       "phone": "",
       "can_make_medical_decisions": true,
       "priority": 2
-    },
-    {
-      "name": "Quincy",
-      "relationship": "Partner",
-      "phone": "",
-      "can_make_medical_decisions": true,
-      "priority": 3
     }
   ],
   
