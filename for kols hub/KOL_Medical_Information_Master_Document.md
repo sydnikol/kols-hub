@@ -40,11 +40,6 @@
    - Relationship: Mother
    - Can make medical decisions: Yes
 
-3. **Additional Contact:**
-   - Name: Quincy
-   - Relationship: Partner
-   - Can make medical decisions: Yes
-
 ### Insurance Information
 - **Primary Insurance:** [User to fill]
 - **Policy #:** [User to fill]
@@ -585,7 +580,7 @@
 - **POTS:** May appear to have abnormal vital signs; elevated HR is baseline
 - **Allergies:** Avoid ketorolac, latex, oranges
 - **Blood Type:** A Positive
-- **Emergency Contacts:** Da'Veon (partner), Mom (mother), Quincy (partner) — all authorized for medical decisions
+- **Emergency Contacts:** Da'Veon (partner), Mom (mother) — all authorized for medical decisions
 
 ---
 
