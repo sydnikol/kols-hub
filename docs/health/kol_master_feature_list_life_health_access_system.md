@@ -125,7 +125,6 @@ Conditions tracked:
 
 ## 10. Partner & Caregiver Interfaces
 Separate views for:
-- Quincy
 - Da’Veon
 - Mom
 - Home Health Aide
